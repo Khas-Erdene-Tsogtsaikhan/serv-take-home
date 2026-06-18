@@ -1,0 +1,18 @@
+{
+  "order_id": "ORD-20260618-0001",
+  "store_id": "SERV-DEMO-001",
+  "timestamp": "2026-06-18T07:42:00Z",
+  "visit_time": "morning",
+  "order_channel": "drive_thru",
+  "cart_items": ["black coffee"],
+  "available_upsells": [
+    "hash browns",
+    "breakfast sandwich",
+    "iced coffee",
+    "cookie",
+    "protein wrap"
+  ],
+  "customer_segment": "health-conscious regular commuter, low sugar preference, medium price sensitivity",
+  "party_size": 1,
+  "returning_customer": true
+}

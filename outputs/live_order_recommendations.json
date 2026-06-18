@@ -1,0 +1,77 @@
+[
+  {
+    "order_id": "ORD-20260618-0001",
+    "recommended_item": "protein wrap",
+    "intent_score": 0.8,
+    "rank": 1,
+    "reason": "Recommended item 'protein wrap' ranks well for order ORD-20260618-0001 because time of day match, cart pairing match are strong for a morning drive_thru order from health-conscious regular commuter, low sugar preference, medium price sensitivity.",
+    "scoring_signals": {
+      "time_of_day_match": 0.9,
+      "cart_pairing_match": 0.9,
+      "persona_match": 0.85,
+      "price_sensitivity_match": 0.7,
+      "dietary_match": 0.6,
+      "basket_expansion_potential": 0.85
+    }
+  },
+  {
+    "order_id": "ORD-20260618-0001",
+    "recommended_item": "breakfast sandwich",
+    "intent_score": 0.74,
+    "rank": 2,
+    "reason": "Recommended item 'breakfast sandwich' ranks well for order ORD-20260618-0001 because time of day match, cart pairing match are strong for a morning drive_thru order from health-conscious regular commuter, low sugar preference, medium price sensitivity.",
+    "scoring_signals": {
+      "time_of_day_match": 0.9,
+      "cart_pairing_match": 0.9,
+      "persona_match": 0.85,
+      "price_sensitivity_match": 0.7,
+      "dietary_match": 0.25,
+      "basket_expansion_potential": 0.85
+    }
+  },
+  {
+    "order_id": "ORD-20260618-0001",
+    "recommended_item": "iced coffee",
+    "intent_score": 0.74,
+    "rank": 3,
+    "reason": "Recommended item 'iced coffee' ranks well for order ORD-20260618-0001 because time of day match, cart pairing match are strong for a morning drive_thru order from health-conscious regular commuter, low sugar preference, medium price sensitivity.",
+    "scoring_signals": {
+      "time_of_day_match": 0.9,
+      "cart_pairing_match": 0.9,
+      "persona_match": 0.85,
+      "price_sensitivity_match": 0.7,
+      "dietary_match": 0.25,
+      "basket_expansion_potential": 0.85
+    }
+  },
+  {
+    "order_id": "ORD-20260618-0001",
+    "recommended_item": "hash browns",
+    "intent_score": 0.69,
+    "rank": 4,
+    "reason": "Recommended item 'hash browns' ranks well for order ORD-20260618-0001 because time of day match, cart pairing match are strong for a morning drive_thru order from health-conscious regular commuter, low sugar preference, medium price sensitivity.",
+    "scoring_signals": {
+      "time_of_day_match": 0.9,
+      "cart_pairing_match": 0.9,
+      "persona_match": 0.5,
+      "price_sensitivity_match": 0.75,
+      "dietary_match": 0.25,
+      "basket_expansion_potential": 0.85
+    }
+  },
+  {
+    "order_id": "ORD-20260618-0001",
+    "recommended_item": "cookie",
+    "intent_score": 0.58,
+    "rank": 5,
+    "reason": "Recommended item 'cookie' ranks well for order ORD-20260618-0001 because cart pairing match, basket expansion potential are strong for a morning drive_thru order from health-conscious regular commuter, low sugar preference, medium price sensitivity.",
+    "scoring_signals": {
+      "time_of_day_match": 0.25,
+      "cart_pairing_match": 0.9,
+      "persona_match": 0.5,
+      "price_sensitivity_match": 0.75,
+      "dietary_match": 0.25,
+      "basket_expansion_potential": 0.85
+    }
+  }
+]

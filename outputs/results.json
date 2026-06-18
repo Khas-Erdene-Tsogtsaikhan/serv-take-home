@@ -1,0 +1,1538 @@
+{
+  "customers": [
+    {
+      "customer_id": "C001",
+      "segment": "health-conscious regular",
+      "visit_time": "morning",
+      "usual_order": "black coffee",
+      "dietary_preference_notes": "low sugar, prefers lighter protein options",
+      "price_sensitivity": "medium",
+      "context": "commuting before work"
+    },
+    {
+      "customer_id": "C002",
+      "segment": "budget-focused student",
+      "visit_time": "late night",
+      "usual_order": "small fries and soda",
+      "dietary_preference_notes": "no strict dietary notes",
+      "price_sensitivity": "high",
+      "context": "student late-night snack"
+    },
+    {
+      "customer_id": "C003",
+      "segment": "busy parent",
+      "visit_time": "morning",
+      "usual_order": "large coffee and kids' breakfast items",
+      "dietary_preference_notes": "family order, mix of sweet and savory",
+      "price_sensitivity": "medium",
+      "context": "school drop-off with children"
+    },
+    {
+      "customer_id": "C004",
+      "segment": "construction worker",
+      "visit_time": "lunch",
+      "usual_order": "double burger combo",
+      "dietary_preference_notes": "high-calorie meal, prefers filling food",
+      "price_sensitivity": "low",
+      "context": "worker lunch break"
+    },
+    {
+      "customer_id": "C005",
+      "segment": "office commuter",
+      "visit_time": "morning",
+      "usual_order": "iced latte",
+      "dietary_preference_notes": "likes caffeine and quick handheld food",
+      "price_sensitivity": "medium",
+      "context": "commuting to downtown office"
+    },
+    {
+      "customer_id": "C006",
+      "segment": "fitness-minded commuter",
+      "visit_time": "morning",
+      "usual_order": "unsweetened tea",
+      "dietary_preference_notes": "high protein, avoids fried sides",
+      "price_sensitivity": "medium",
+      "context": "post-gym commute"
+    },
+    {
+      "customer_id": "C007",
+      "segment": "value-menu loyalist",
+      "visit_time": "lunch",
+      "usual_order": "value burger and water",
+      "dietary_preference_notes": "avoids premium add-ons",
+      "price_sensitivity": "high",
+      "context": "quick solo lunch on a budget"
+    },
+    {
+      "customer_id": "C008",
+      "segment": "sweet-treat impulse buyer",
+      "visit_time": "afternoon",
+      "usual_order": "vanilla iced coffee",
+      "dietary_preference_notes": "enjoys desserts and snacks",
+      "price_sensitivity": "low",
+      "context": "afternoon energy dip"
+    },
+    {
+      "customer_id": "C009",
+      "segment": "night-shift nurse",
+      "visit_time": "late night",
+      "usual_order": "hot coffee",
+      "dietary_preference_notes": "needs caffeine, prefers easy-to-eat items",
+      "price_sensitivity": "medium",
+      "context": "break during night shift"
+    },
+    {
+      "customer_id": "C010",
+      "segment": "vegetarian-leaning regular",
+      "visit_time": "lunch",
+      "usual_order": "side salad and iced tea",
+      "dietary_preference_notes": "avoids meat when possible, prefers lighter items",
+      "price_sensitivity": "medium",
+      "context": "short lunch break"
+    },
+    {
+      "customer_id": "C011",
+      "segment": "breakfast sandwich loyalist",
+      "visit_time": "morning",
+      "usual_order": "sausage biscuit",
+      "dietary_preference_notes": "likes savory breakfast",
+      "price_sensitivity": "low",
+      "context": "routine drive-thru breakfast"
+    },
+    {
+      "customer_id": "C012",
+      "segment": "delivery driver",
+      "visit_time": "afternoon",
+      "usual_order": "black coffee and fries",
+      "dietary_preference_notes": "needs portable snacks",
+      "price_sensitivity": "high",
+      "context": "between delivery runs"
+    },
+    {
+      "customer_id": "C013",
+      "segment": "family dinner buyer",
+      "visit_time": "lunch",
+      "usual_order": "multiple burger meals",
+      "dietary_preference_notes": "ordering for adults and kids",
+      "price_sensitivity": "medium",
+      "context": "family order during errands"
+    },
+    {
+      "customer_id": "C014",
+      "segment": "low-carb customer",
+      "visit_time": "lunch",
+      "usual_order": "grilled chicken without bun",
+      "dietary_preference_notes": "low carb, avoids cookies and starchy sides",
+      "price_sensitivity": "medium",
+      "context": "lunch after appointment"
+    },
+    {
+      "customer_id": "C015",
+      "segment": "college athlete",
+      "visit_time": "afternoon",
+      "usual_order": "chicken sandwich",
+      "dietary_preference_notes": "high protein, large appetite",
+      "price_sensitivity": "low",
+      "context": "after practice snack"
+    },
+    {
+      "customer_id": "C016",
+      "segment": "coffee-only regular",
+      "visit_time": "morning",
+      "usual_order": "large black coffee",
+      "dietary_preference_notes": "rarely adds food",
+      "price_sensitivity": "high",
+      "context": "fast commute with exact routine"
+    },
+    {
+      "customer_id": "C017",
+      "segment": "remote worker",
+      "visit_time": "afternoon",
+      "usual_order": "cold brew",
+      "dietary_preference_notes": "likes small treats with coffee",
+      "price_sensitivity": "medium",
+      "context": "coffee run between meetings"
+    },
+    {
+      "customer_id": "C018",
+      "segment": "road-trip traveler",
+      "visit_time": "morning",
+      "usual_order": "breakfast combo",
+      "dietary_preference_notes": "open to convenient add-ons",
+      "price_sensitivity": "low",
+      "context": "long drive stop"
+    },
+    {
+      "customer_id": "C019",
+      "segment": "teen snack buyer",
+      "visit_time": "late night",
+      "usual_order": "milkshake",
+      "dietary_preference_notes": "likes sweet items, limited budget",
+      "price_sensitivity": "high",
+      "context": "late-night hangout"
+    },
+    {
+      "customer_id": "C020",
+      "segment": "health-conscious parent",
+      "visit_time": "lunch",
+      "usual_order": "grilled chicken wrap",
+      "dietary_preference_notes": "balanced meal, avoids fried sides",
+      "price_sensitivity": "medium",
+      "context": "quick parent lunch"
+    },
+    {
+      "customer_id": "C021",
+      "segment": "early shift worker",
+      "visit_time": "morning",
+      "usual_order": "hot coffee and hash browns",
+      "dietary_preference_notes": "needs filling breakfast",
+      "price_sensitivity": "low",
+      "context": "before early warehouse shift"
+    },
+    {
+      "customer_id": "C022",
+      "segment": "dessert add-on fan",
+      "visit_time": "lunch",
+      "usual_order": "cheeseburger combo",
+      "dietary_preference_notes": "often adds dessert",
+      "price_sensitivity": "low",
+      "context": "casual lunch treat"
+    },
+    {
+      "customer_id": "C023",
+      "segment": "price-sensitive senior",
+      "visit_time": "morning",
+      "usual_order": "senior coffee",
+      "dietary_preference_notes": "small portions, predictable order",
+      "price_sensitivity": "high",
+      "context": "morning routine stop"
+    },
+    {
+      "customer_id": "C024",
+      "segment": "plant-forward student",
+      "visit_time": "lunch",
+      "usual_order": "iced tea and small salad",
+      "dietary_preference_notes": "prefers vegetarian or lighter choices",
+      "price_sensitivity": "high",
+      "context": "campus lunch break"
+    },
+    {
+      "customer_id": "C025",
+      "segment": "late-night gamer",
+      "visit_time": "late night",
+      "usual_order": "spicy chicken sandwich",
+      "dietary_preference_notes": "likes indulgent snacks and caffeine",
+      "price_sensitivity": "medium",
+      "context": "late-night snack run"
+    }
+  ],
+  "scores": [
+    {
+      "customer_id": "C001",
+      "segment": "health-conscious regular",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would definitely add the protein wrap because it fits my order and the moment very well. As a health-conscious regular on a commuting before work, my usual order is black coffee.",
+      "intent_score": 0.84,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C001",
+      "segment": "health-conscious regular",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would probably add the iced coffee because it matches what I usually want at this time of day. As a health-conscious regular on a commuting before work, my usual order is black coffee.",
+      "intent_score": 0.74,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C001",
+      "segment": "health-conscious regular",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I would probably add the hash browns because it matches what I usually want at this time of day. As a health-conscious regular on a commuting before work, my usual order is black coffee.",
+      "intent_score": 0.69,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C001",
+      "segment": "health-conscious regular",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I would probably add the breakfast sandwich because it matches what I usually want at this time of day. As a health-conscious regular on a commuting before work, my usual order is black coffee.",
+      "intent_score": 0.68,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C001",
+      "segment": "health-conscious regular",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I might consider the cookie because it is somewhat relevant, but not an automatic choice. As a health-conscious regular on a commuting before work, my usual order is black coffee.",
+      "intent_score": 0.58,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C002",
+      "segment": "budget-focused student",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would definitely add the cookie because it fits my order and the moment very well. As a budget-focused student on a student late-night snack, my usual order is small fries and soda.",
+      "intent_score": 0.88,
+      "anchor_statement": "I would definitely buy this."
+    },
+    {
+      "customer_id": "C002",
+      "segment": "budget-focused student",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I might consider the iced coffee because it is somewhat relevant, but not an automatic choice. As a budget-focused student on a student late-night snack, my usual order is small fries and soda.",
+      "intent_score": 0.62,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C002",
+      "segment": "budget-focused student",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a budget-focused student on a student late-night snack, my usual order is small fries and soda.",
+      "intent_score": 0.59,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C002",
+      "segment": "budget-focused student",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I might consider the protein wrap because it is somewhat relevant, but not an automatic choice. As a budget-focused student on a student late-night snack, my usual order is small fries and soda.",
+      "intent_score": 0.52,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C002",
+      "segment": "budget-focused student",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a budget-focused student on a student late-night snack, my usual order is small fries and soda.",
+      "intent_score": 0.52,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C003",
+      "segment": "busy parent",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I would definitely add the hash browns because it fits my order and the moment very well. As a busy parent on a school drop-off with children, my usual order is large coffee and kids' breakfast items.",
+      "intent_score": 0.87,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C003",
+      "segment": "busy parent",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I would definitely add the breakfast sandwich because it fits my order and the moment very well. As a busy parent on a school drop-off with children, my usual order is large coffee and kids' breakfast items.",
+      "intent_score": 0.84,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C003",
+      "segment": "busy parent",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would probably add the iced coffee because it matches what I usually want at this time of day. As a busy parent on a school drop-off with children, my usual order is large coffee and kids' breakfast items.",
+      "intent_score": 0.8,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C003",
+      "segment": "busy parent",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would probably add the protein wrap because it matches what I usually want at this time of day. As a busy parent on a school drop-off with children, my usual order is large coffee and kids' breakfast items.",
+      "intent_score": 0.8,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C003",
+      "segment": "busy parent",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would probably add the cookie because it matches what I usually want at this time of day. As a busy parent on a school drop-off with children, my usual order is large coffee and kids' breakfast items.",
+      "intent_score": 0.76,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C004",
+      "segment": "construction worker",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would probably add the cookie because it matches what I usually want at this time of day. As a construction worker on a worker lunch break, my usual order is double burger combo.",
+      "intent_score": 0.73,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C004",
+      "segment": "construction worker",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I would probably add the breakfast sandwich because it matches what I usually want at this time of day. As a construction worker on a worker lunch break, my usual order is double burger combo.",
+      "intent_score": 0.68,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C004",
+      "segment": "construction worker",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I might consider the protein wrap because it is somewhat relevant, but not an automatic choice. As a construction worker on a worker lunch break, my usual order is double burger combo.",
+      "intent_score": 0.63,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C004",
+      "segment": "construction worker",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a construction worker on a worker lunch break, my usual order is double burger combo.",
+      "intent_score": 0.61,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C004",
+      "segment": "construction worker",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I might consider the iced coffee because it is somewhat relevant, but not an automatic choice. As a construction worker on a worker lunch break, my usual order is double burger combo.",
+      "intent_score": 0.58,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C005",
+      "segment": "office commuter",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would definitely add the iced coffee because it fits my order and the moment very well. As a office commuter on a commuting to downtown office, my usual order is iced latte.",
+      "intent_score": 0.84,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C005",
+      "segment": "office commuter",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I would probably add the breakfast sandwich because it matches what I usually want at this time of day. As a office commuter on a commuting to downtown office, my usual order is iced latte.",
+      "intent_score": 0.72,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C005",
+      "segment": "office commuter",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a office commuter on a commuting to downtown office, my usual order is iced latte.",
+      "intent_score": 0.67,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C005",
+      "segment": "office commuter",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I might consider the protein wrap because it is somewhat relevant, but not an automatic choice. As a office commuter on a commuting to downtown office, my usual order is iced latte.",
+      "intent_score": 0.67,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C005",
+      "segment": "office commuter",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I might consider the cookie because it is somewhat relevant, but not an automatic choice. As a office commuter on a commuting to downtown office, my usual order is iced latte.",
+      "intent_score": 0.57,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C006",
+      "segment": "fitness-minded commuter",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would definitely add the protein wrap because it fits my order and the moment very well. As a fitness-minded commuter on a post-gym commute, my usual order is unsweetened tea.",
+      "intent_score": 0.84,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C006",
+      "segment": "fitness-minded commuter",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would probably add the iced coffee because it matches what I usually want at this time of day. As a fitness-minded commuter on a post-gym commute, my usual order is unsweetened tea.",
+      "intent_score": 0.74,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C006",
+      "segment": "fitness-minded commuter",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I would probably add the breakfast sandwich because it matches what I usually want at this time of day. As a fitness-minded commuter on a post-gym commute, my usual order is unsweetened tea.",
+      "intent_score": 0.72,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C006",
+      "segment": "fitness-minded commuter",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a fitness-minded commuter on a post-gym commute, my usual order is unsweetened tea.",
+      "intent_score": 0.62,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C006",
+      "segment": "fitness-minded commuter",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I might consider the cookie because it is somewhat relevant, but not an automatic choice. As a fitness-minded commuter on a post-gym commute, my usual order is unsweetened tea.",
+      "intent_score": 0.57,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C007",
+      "segment": "value-menu loyalist",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would probably add the cookie because it matches what I usually want at this time of day. As a value-menu loyalist on a quick solo lunch on a budget, my usual order is value burger and water.",
+      "intent_score": 0.78,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C007",
+      "segment": "value-menu loyalist",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a value-menu loyalist on a quick solo lunch on a budget, my usual order is value burger and water.",
+      "intent_score": 0.63,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C007",
+      "segment": "value-menu loyalist",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I might consider the protein wrap because it is somewhat relevant, but not an automatic choice. As a value-menu loyalist on a quick solo lunch on a budget, my usual order is value burger and water.",
+      "intent_score": 0.62,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C007",
+      "segment": "value-menu loyalist",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I might consider the iced coffee because it is somewhat relevant, but not an automatic choice. As a value-menu loyalist on a quick solo lunch on a budget, my usual order is value burger and water.",
+      "intent_score": 0.52,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C007",
+      "segment": "value-menu loyalist",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a value-menu loyalist on a quick solo lunch on a budget, my usual order is value burger and water.",
+      "intent_score": 0.52,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C008",
+      "segment": "sweet-treat impulse buyer",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would definitely add the cookie because it fits my order and the moment very well. As a sweet-treat impulse buyer on a afternoon energy dip, my usual order is vanilla iced coffee.",
+      "intent_score": 0.83,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C008",
+      "segment": "sweet-treat impulse buyer",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would probably add the iced coffee because it matches what I usually want at this time of day. As a sweet-treat impulse buyer on a afternoon energy dip, my usual order is vanilla iced coffee.",
+      "intent_score": 0.72,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C008",
+      "segment": "sweet-treat impulse buyer",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would probably add the protein wrap because it matches what I usually want at this time of day. As a sweet-treat impulse buyer on a afternoon energy dip, my usual order is vanilla iced coffee.",
+      "intent_score": 0.71,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C008",
+      "segment": "sweet-treat impulse buyer",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a sweet-treat impulse buyer on a afternoon energy dip, my usual order is vanilla iced coffee.",
+      "intent_score": 0.66,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C008",
+      "segment": "sweet-treat impulse buyer",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a sweet-treat impulse buyer on a afternoon energy dip, my usual order is vanilla iced coffee.",
+      "intent_score": 0.62,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C009",
+      "segment": "night-shift nurse",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would definitely add the iced coffee because it fits my order and the moment very well. As a night-shift nurse on a break during night shift, my usual order is hot coffee.",
+      "intent_score": 0.84,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C009",
+      "segment": "night-shift nurse",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would probably add the cookie because it matches what I usually want at this time of day. As a night-shift nurse on a break during night shift, my usual order is hot coffee.",
+      "intent_score": 0.75,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C009",
+      "segment": "night-shift nurse",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a night-shift nurse on a break during night shift, my usual order is hot coffee.",
+      "intent_score": 0.64,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C009",
+      "segment": "night-shift nurse",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I might consider the protein wrap because it is somewhat relevant, but not an automatic choice. As a night-shift nurse on a break during night shift, my usual order is hot coffee.",
+      "intent_score": 0.63,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C009",
+      "segment": "night-shift nurse",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a night-shift nurse on a break during night shift, my usual order is hot coffee.",
+      "intent_score": 0.63,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C010",
+      "segment": "vegetarian-leaning regular",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would definitely add the protein wrap because it fits my order and the moment very well. As a vegetarian-leaning regular on a short lunch break, my usual order is side salad and iced tea.",
+      "intent_score": 0.84,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C010",
+      "segment": "vegetarian-leaning regular",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I might consider the cookie because it is somewhat relevant, but not an automatic choice. As a vegetarian-leaning regular on a short lunch break, my usual order is side salad and iced tea.",
+      "intent_score": 0.67,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C010",
+      "segment": "vegetarian-leaning regular",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I might consider the iced coffee because it is somewhat relevant, but not an automatic choice. As a vegetarian-leaning regular on a short lunch break, my usual order is side salad and iced tea.",
+      "intent_score": 0.63,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C010",
+      "segment": "vegetarian-leaning regular",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a vegetarian-leaning regular on a short lunch break, my usual order is side salad and iced tea.",
+      "intent_score": 0.57,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C010",
+      "segment": "vegetarian-leaning regular",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a vegetarian-leaning regular on a short lunch break, my usual order is side salad and iced tea.",
+      "intent_score": 0.5,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C011",
+      "segment": "breakfast sandwich loyalist",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I would definitely add the hash browns because it fits my order and the moment very well. As a breakfast sandwich loyalist on a routine drive-thru breakfast, my usual order is sausage biscuit.",
+      "intent_score": 0.83,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C011",
+      "segment": "breakfast sandwich loyalist",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I would probably add the breakfast sandwich because it matches what I usually want at this time of day. As a breakfast sandwich loyalist on a routine drive-thru breakfast, my usual order is sausage biscuit.",
+      "intent_score": 0.79,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C011",
+      "segment": "breakfast sandwich loyalist",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would probably add the iced coffee because it matches what I usually want at this time of day. As a breakfast sandwich loyalist on a routine drive-thru breakfast, my usual order is sausage biscuit.",
+      "intent_score": 0.69,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C011",
+      "segment": "breakfast sandwich loyalist",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would probably add the protein wrap because it matches what I usually want at this time of day. As a breakfast sandwich loyalist on a routine drive-thru breakfast, my usual order is sausage biscuit.",
+      "intent_score": 0.69,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C011",
+      "segment": "breakfast sandwich loyalist",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I might consider the cookie because it is somewhat relevant, but not an automatic choice. As a breakfast sandwich loyalist on a routine drive-thru breakfast, my usual order is sausage biscuit.",
+      "intent_score": 0.55,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C012",
+      "segment": "delivery driver",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would probably add the iced coffee because it matches what I usually want at this time of day. As a delivery driver on a between delivery runs, my usual order is black coffee and fries.",
+      "intent_score": 0.8,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C012",
+      "segment": "delivery driver",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would probably add the cookie because it matches what I usually want at this time of day. As a delivery driver on a between delivery runs, my usual order is black coffee and fries.",
+      "intent_score": 0.79,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C012",
+      "segment": "delivery driver",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would probably add the protein wrap because it matches what I usually want at this time of day. As a delivery driver on a between delivery runs, my usual order is black coffee and fries.",
+      "intent_score": 0.74,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C012",
+      "segment": "delivery driver",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a delivery driver on a between delivery runs, my usual order is black coffee and fries.",
+      "intent_score": 0.64,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C012",
+      "segment": "delivery driver",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a delivery driver on a between delivery runs, my usual order is black coffee and fries.",
+      "intent_score": 0.63,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C013",
+      "segment": "family dinner buyer",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would definitely add the cookie because it fits my order and the moment very well. As a family dinner buyer on a family order during errands, my usual order is multiple burger meals.",
+      "intent_score": 0.83,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C013",
+      "segment": "family dinner buyer",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I might consider the protein wrap because it is somewhat relevant, but not an automatic choice. As a family dinner buyer on a family order during errands, my usual order is multiple burger meals.",
+      "intent_score": 0.67,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C013",
+      "segment": "family dinner buyer",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a family dinner buyer on a family order during errands, my usual order is multiple burger meals.",
+      "intent_score": 0.58,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C013",
+      "segment": "family dinner buyer",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I might consider the iced coffee because it is somewhat relevant, but not an automatic choice. As a family dinner buyer on a family order during errands, my usual order is multiple burger meals.",
+      "intent_score": 0.56,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C013",
+      "segment": "family dinner buyer",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a family dinner buyer on a family order during errands, my usual order is multiple burger meals.",
+      "intent_score": 0.56,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C014",
+      "segment": "low-carb customer",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would probably add the protein wrap because it matches what I usually want at this time of day. As a low-carb customer on a lunch after appointment, my usual order is grilled chicken without bun.",
+      "intent_score": 0.74,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C014",
+      "segment": "low-carb customer",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I might consider the cookie because it is somewhat relevant, but not an automatic choice. As a low-carb customer on a lunch after appointment, my usual order is grilled chicken without bun.",
+      "intent_score": 0.62,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C014",
+      "segment": "low-carb customer",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I might consider the iced coffee because it is somewhat relevant, but not an automatic choice. As a low-carb customer on a lunch after appointment, my usual order is grilled chicken without bun.",
+      "intent_score": 0.56,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C014",
+      "segment": "low-carb customer",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a low-carb customer on a lunch after appointment, my usual order is grilled chicken without bun.",
+      "intent_score": 0.51,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C014",
+      "segment": "low-carb customer",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a low-carb customer on a lunch after appointment, my usual order is grilled chicken without bun.",
+      "intent_score": 0.5,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C015",
+      "segment": "college athlete",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would probably add the protein wrap because it matches what I usually want at this time of day. As a college athlete on a after practice snack, my usual order is chicken sandwich.",
+      "intent_score": 0.79,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C015",
+      "segment": "college athlete",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would probably add the iced coffee because it matches what I usually want at this time of day. As a college athlete on a after practice snack, my usual order is chicken sandwich.",
+      "intent_score": 0.77,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C015",
+      "segment": "college athlete",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would probably add the cookie because it matches what I usually want at this time of day. As a college athlete on a after practice snack, my usual order is chicken sandwich.",
+      "intent_score": 0.7,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C015",
+      "segment": "college athlete",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a college athlete on a after practice snack, my usual order is chicken sandwich.",
+      "intent_score": 0.62,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C015",
+      "segment": "college athlete",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a college athlete on a after practice snack, my usual order is chicken sandwich.",
+      "intent_score": 0.58,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C016",
+      "segment": "coffee-only regular",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would probably add the iced coffee because it matches what I usually want at this time of day. As a coffee-only regular on a fast commute with exact routine, my usual order is large black coffee.",
+      "intent_score": 0.8,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C016",
+      "segment": "coffee-only regular",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I would probably add the hash browns because it matches what I usually want at this time of day. As a coffee-only regular on a fast commute with exact routine, my usual order is large black coffee.",
+      "intent_score": 0.75,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C016",
+      "segment": "coffee-only regular",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would probably add the protein wrap because it matches what I usually want at this time of day. As a coffee-only regular on a fast commute with exact routine, my usual order is large black coffee.",
+      "intent_score": 0.74,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C016",
+      "segment": "coffee-only regular",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I would probably add the breakfast sandwich because it matches what I usually want at this time of day. As a coffee-only regular on a fast commute with exact routine, my usual order is large black coffee.",
+      "intent_score": 0.68,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C016",
+      "segment": "coffee-only regular",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I might consider the cookie because it is somewhat relevant, but not an automatic choice. As a coffee-only regular on a fast commute with exact routine, my usual order is large black coffee.",
+      "intent_score": 0.64,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C017",
+      "segment": "remote worker",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would probably add the iced coffee because it matches what I usually want at this time of day. As a remote worker on a coffee run between meetings, my usual order is cold brew.",
+      "intent_score": 0.8,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C017",
+      "segment": "remote worker",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would probably add the cookie because it matches what I usually want at this time of day. As a remote worker on a coffee run between meetings, my usual order is cold brew.",
+      "intent_score": 0.73,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C017",
+      "segment": "remote worker",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I might consider the protein wrap because it is somewhat relevant, but not an automatic choice. As a remote worker on a coffee run between meetings, my usual order is cold brew.",
+      "intent_score": 0.67,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C017",
+      "segment": "remote worker",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a remote worker on a coffee run between meetings, my usual order is cold brew.",
+      "intent_score": 0.62,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C017",
+      "segment": "remote worker",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a remote worker on a coffee run between meetings, my usual order is cold brew.",
+      "intent_score": 0.62,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C018",
+      "segment": "road-trip traveler",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I would definitely add the breakfast sandwich because it fits my order and the moment very well. As a road-trip traveler on a long drive stop, my usual order is breakfast combo.",
+      "intent_score": 0.83,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C018",
+      "segment": "road-trip traveler",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I would probably add the hash browns because it matches what I usually want at this time of day. As a road-trip traveler on a long drive stop, my usual order is breakfast combo.",
+      "intent_score": 0.79,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C018",
+      "segment": "road-trip traveler",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would probably add the iced coffee because it matches what I usually want at this time of day. As a road-trip traveler on a long drive stop, my usual order is breakfast combo.",
+      "intent_score": 0.69,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C018",
+      "segment": "road-trip traveler",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would probably add the protein wrap because it matches what I usually want at this time of day. As a road-trip traveler on a long drive stop, my usual order is breakfast combo.",
+      "intent_score": 0.69,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C018",
+      "segment": "road-trip traveler",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I might consider the cookie because it is somewhat relevant, but not an automatic choice. As a road-trip traveler on a long drive stop, my usual order is breakfast combo.",
+      "intent_score": 0.55,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C019",
+      "segment": "teen snack buyer",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would definitely add the cookie because it fits my order and the moment very well. As a teen snack buyer on a late-night hangout, my usual order is milkshake.",
+      "intent_score": 0.88,
+      "anchor_statement": "I would definitely buy this."
+    },
+    {
+      "customer_id": "C019",
+      "segment": "teen snack buyer",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I might consider the iced coffee because it is somewhat relevant, but not an automatic choice. As a teen snack buyer on a late-night hangout, my usual order is milkshake.",
+      "intent_score": 0.62,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C019",
+      "segment": "teen snack buyer",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a teen snack buyer on a late-night hangout, my usual order is milkshake.",
+      "intent_score": 0.59,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C019",
+      "segment": "teen snack buyer",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I might consider the protein wrap because it is somewhat relevant, but not an automatic choice. As a teen snack buyer on a late-night hangout, my usual order is milkshake.",
+      "intent_score": 0.52,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C019",
+      "segment": "teen snack buyer",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a teen snack buyer on a late-night hangout, my usual order is milkshake.",
+      "intent_score": 0.52,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C020",
+      "segment": "health-conscious parent",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would definitely add the protein wrap because it fits my order and the moment very well. As a health-conscious parent on a quick parent lunch, my usual order is grilled chicken wrap.",
+      "intent_score": 0.84,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C020",
+      "segment": "health-conscious parent",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I might consider the cookie because it is somewhat relevant, but not an automatic choice. As a health-conscious parent on a quick parent lunch, my usual order is grilled chicken wrap.",
+      "intent_score": 0.67,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C020",
+      "segment": "health-conscious parent",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a health-conscious parent on a quick parent lunch, my usual order is grilled chicken wrap.",
+      "intent_score": 0.57,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C020",
+      "segment": "health-conscious parent",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I might consider the iced coffee because it is somewhat relevant, but not an automatic choice. As a health-conscious parent on a quick parent lunch, my usual order is grilled chicken wrap.",
+      "intent_score": 0.56,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C020",
+      "segment": "health-conscious parent",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a health-conscious parent on a quick parent lunch, my usual order is grilled chicken wrap.",
+      "intent_score": 0.5,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C021",
+      "segment": "early shift worker",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I would definitely add the breakfast sandwich because it fits my order and the moment very well. As a early shift worker on a before early warehouse shift, my usual order is hot coffee and hash browns.",
+      "intent_score": 0.87,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C021",
+      "segment": "early shift worker",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would definitely add the iced coffee because it fits my order and the moment very well. As a early shift worker on a before early warehouse shift, my usual order is hot coffee and hash browns.",
+      "intent_score": 0.83,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C021",
+      "segment": "early shift worker",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would probably add the protein wrap because it matches what I usually want at this time of day. As a early shift worker on a before early warehouse shift, my usual order is hot coffee and hash browns.",
+      "intent_score": 0.77,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C021",
+      "segment": "early shift worker",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I would probably add the hash browns because it matches what I usually want at this time of day. As a early shift worker on a before early warehouse shift, my usual order is hot coffee and hash browns.",
+      "intent_score": 0.68,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C021",
+      "segment": "early shift worker",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I might consider the cookie because it is somewhat relevant, but not an automatic choice. As a early shift worker on a before early warehouse shift, my usual order is hot coffee and hash browns.",
+      "intent_score": 0.62,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C022",
+      "segment": "dessert add-on fan",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would probably add the cookie because it matches what I usually want at this time of day. As a dessert add-on fan on a casual lunch treat, my usual order is cheeseburger combo.",
+      "intent_score": 0.79,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C022",
+      "segment": "dessert add-on fan",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I might consider the protein wrap because it is somewhat relevant, but not an automatic choice. As a dessert add-on fan on a casual lunch treat, my usual order is cheeseburger combo.",
+      "intent_score": 0.63,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C022",
+      "segment": "dessert add-on fan",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I might consider the iced coffee because it is somewhat relevant, but not an automatic choice. As a dessert add-on fan on a casual lunch treat, my usual order is cheeseburger combo.",
+      "intent_score": 0.58,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C022",
+      "segment": "dessert add-on fan",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a dessert add-on fan on a casual lunch treat, my usual order is cheeseburger combo.",
+      "intent_score": 0.58,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C022",
+      "segment": "dessert add-on fan",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a dessert add-on fan on a casual lunch treat, my usual order is cheeseburger combo.",
+      "intent_score": 0.55,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C023",
+      "segment": "price-sensitive senior",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I would probably add the hash browns because it matches what I usually want at this time of day. As a price-sensitive senior on a morning routine stop, my usual order is senior coffee.",
+      "intent_score": 0.78,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C023",
+      "segment": "price-sensitive senior",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would probably add the iced coffee because it matches what I usually want at this time of day. As a price-sensitive senior on a morning routine stop, my usual order is senior coffee.",
+      "intent_score": 0.76,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C023",
+      "segment": "price-sensitive senior",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would probably add the protein wrap because it matches what I usually want at this time of day. As a price-sensitive senior on a morning routine stop, my usual order is senior coffee.",
+      "intent_score": 0.7,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C023",
+      "segment": "price-sensitive senior",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I would probably add the breakfast sandwich because it matches what I usually want at this time of day. As a price-sensitive senior on a morning routine stop, my usual order is senior coffee.",
+      "intent_score": 0.7,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C023",
+      "segment": "price-sensitive senior",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I might consider the cookie because it is somewhat relevant, but not an automatic choice. As a price-sensitive senior on a morning routine stop, my usual order is senior coffee.",
+      "intent_score": 0.67,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C024",
+      "segment": "plant-forward student",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I would probably add the protein wrap because it matches what I usually want at this time of day. As a plant-forward student on a campus lunch break, my usual order is iced tea and small salad.",
+      "intent_score": 0.8,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C024",
+      "segment": "plant-forward student",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would probably add the cookie because it matches what I usually want at this time of day. As a plant-forward student on a campus lunch break, my usual order is iced tea and small salad.",
+      "intent_score": 0.76,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C024",
+      "segment": "plant-forward student",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I might consider the iced coffee because it is somewhat relevant, but not an automatic choice. As a plant-forward student on a campus lunch break, my usual order is iced tea and small salad.",
+      "intent_score": 0.59,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C024",
+      "segment": "plant-forward student",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a plant-forward student on a campus lunch break, my usual order is iced tea and small salad.",
+      "intent_score": 0.59,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C024",
+      "segment": "plant-forward student",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I would probably skip the breakfast sandwich because it does not line up strongly with my usual order. As a plant-forward student on a campus lunch break, my usual order is iced tea and small salad.",
+      "intent_score": 0.46,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C025",
+      "segment": "late-night gamer",
+      "upsell_item": "iced coffee",
+      "purchase_reaction": "I would definitely add the iced coffee because it fits my order and the moment very well. As a late-night gamer on a late-night snack run, my usual order is spicy chicken sandwich.",
+      "intent_score": 0.84,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C025",
+      "segment": "late-night gamer",
+      "upsell_item": "cookie",
+      "purchase_reaction": "I would probably add the cookie because it matches what I usually want at this time of day. As a late-night gamer on a late-night snack run, my usual order is spicy chicken sandwich.",
+      "intent_score": 0.72,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C025",
+      "segment": "late-night gamer",
+      "upsell_item": "hash browns",
+      "purchase_reaction": "I might consider the hash browns because it is somewhat relevant, but not an automatic choice. As a late-night gamer on a late-night snack run, my usual order is spicy chicken sandwich.",
+      "intent_score": 0.64,
+      "anchor_statement": "I would probably buy this."
+    },
+    {
+      "customer_id": "C025",
+      "segment": "late-night gamer",
+      "upsell_item": "protein wrap",
+      "purchase_reaction": "I might consider the protein wrap because it is somewhat relevant, but not an automatic choice. As a late-night gamer on a late-night snack run, my usual order is spicy chicken sandwich.",
+      "intent_score": 0.56,
+      "anchor_statement": "I might consider buying this."
+    },
+    {
+      "customer_id": "C025",
+      "segment": "late-night gamer",
+      "upsell_item": "breakfast sandwich",
+      "purchase_reaction": "I might consider the breakfast sandwich because it is somewhat relevant, but not an automatic choice. As a late-night gamer on a late-night snack run, my usual order is spicy chicken sandwich.",
+      "intent_score": 0.56,
+      "anchor_statement": "I might consider buying this."
+    }
+  ],
+  "top_recommendations": [
+    {
+      "customer_id": "C001",
+      "segment": "health-conscious regular",
+      "visit_time": "morning",
+      "top_1_item": "protein wrap",
+      "top_1_score": 0.84,
+      "top_2_item": "iced coffee",
+      "top_2_score": 0.74,
+      "top_3_item": "hash browns",
+      "top_3_score": 0.69,
+      "reasoning": "Protein Wrap is the strongest fit for this morning visit because the customer is a health-conscious regular, usually orders black coffee, and has medium price sensitivity."
+    },
+    {
+      "customer_id": "C002",
+      "segment": "budget-focused student",
+      "visit_time": "late night",
+      "top_1_item": "cookie",
+      "top_1_score": 0.88,
+      "top_2_item": "iced coffee",
+      "top_2_score": 0.62,
+      "top_3_item": "hash browns",
+      "top_3_score": 0.59,
+      "reasoning": "Cookie is the strongest fit for this late night visit because the customer is a budget-focused student, usually orders small fries and soda, and has high price sensitivity."
+    },
+    {
+      "customer_id": "C003",
+      "segment": "busy parent",
+      "visit_time": "morning",
+      "top_1_item": "hash browns",
+      "top_1_score": 0.87,
+      "top_2_item": "breakfast sandwich",
+      "top_2_score": 0.84,
+      "top_3_item": "iced coffee",
+      "top_3_score": 0.8,
+      "reasoning": "Hash Browns is the strongest fit for this morning visit because the customer is a busy parent, usually orders large coffee and kids' breakfast items, and has medium price sensitivity."
+    },
+    {
+      "customer_id": "C004",
+      "segment": "construction worker",
+      "visit_time": "lunch",
+      "top_1_item": "cookie",
+      "top_1_score": 0.73,
+      "top_2_item": "breakfast sandwich",
+      "top_2_score": 0.68,
+      "top_3_item": "protein wrap",
+      "top_3_score": 0.63,
+      "reasoning": "Cookie is the strongest fit for this lunch visit because the customer is a construction worker, usually orders double burger combo, and has low price sensitivity."
+    },
+    {
+      "customer_id": "C005",
+      "segment": "office commuter",
+      "visit_time": "morning",
+      "top_1_item": "iced coffee",
+      "top_1_score": 0.84,
+      "top_2_item": "breakfast sandwich",
+      "top_2_score": 0.72,
+      "top_3_item": "hash browns",
+      "top_3_score": 0.67,
+      "reasoning": "Iced Coffee is the strongest fit for this morning visit because the customer is a office commuter, usually orders iced latte, and has medium price sensitivity."
+    },
+    {
+      "customer_id": "C006",
+      "segment": "fitness-minded commuter",
+      "visit_time": "morning",
+      "top_1_item": "protein wrap",
+      "top_1_score": 0.84,
+      "top_2_item": "iced coffee",
+      "top_2_score": 0.74,
+      "top_3_item": "breakfast sandwich",
+      "top_3_score": 0.72,
+      "reasoning": "Protein Wrap is the strongest fit for this morning visit because the customer is a fitness-minded commuter, usually orders unsweetened tea, and has medium price sensitivity."
+    },
+    {
+      "customer_id": "C007",
+      "segment": "value-menu loyalist",
+      "visit_time": "lunch",
+      "top_1_item": "cookie",
+      "top_1_score": 0.78,
+      "top_2_item": "hash browns",
+      "top_2_score": 0.63,
+      "top_3_item": "protein wrap",
+      "top_3_score": 0.62,
+      "reasoning": "Cookie is the strongest fit for this lunch visit because the customer is a value-menu loyalist, usually orders value burger and water, and has high price sensitivity."
+    },
+    {
+      "customer_id": "C008",
+      "segment": "sweet-treat impulse buyer",
+      "visit_time": "afternoon",
+      "top_1_item": "cookie",
+      "top_1_score": 0.83,
+      "top_2_item": "iced coffee",
+      "top_2_score": 0.72,
+      "top_3_item": "protein wrap",
+      "top_3_score": 0.71,
+      "reasoning": "Cookie is the strongest fit for this afternoon visit because the customer is a sweet-treat impulse buyer, usually orders vanilla iced coffee, and has low price sensitivity."
+    },
+    {
+      "customer_id": "C009",
+      "segment": "night-shift nurse",
+      "visit_time": "late night",
+      "top_1_item": "iced coffee",
+      "top_1_score": 0.84,
+      "top_2_item": "cookie",
+      "top_2_score": 0.75,
+      "top_3_item": "hash browns",
+      "top_3_score": 0.64,
+      "reasoning": "Iced Coffee is the strongest fit for this late night visit because the customer is a night-shift nurse, usually orders hot coffee, and has medium price sensitivity."
+    },
+    {
+      "customer_id": "C010",
+      "segment": "vegetarian-leaning regular",
+      "visit_time": "lunch",
+      "top_1_item": "protein wrap",
+      "top_1_score": 0.84,
+      "top_2_item": "cookie",
+      "top_2_score": 0.67,
+      "top_3_item": "iced coffee",
+      "top_3_score": 0.63,
+      "reasoning": "Protein Wrap is the strongest fit for this lunch visit because the customer is a vegetarian-leaning regular, usually orders side salad and iced tea, and has medium price sensitivity."
+    },
+    {
+      "customer_id": "C011",
+      "segment": "breakfast sandwich loyalist",
+      "visit_time": "morning",
+      "top_1_item": "hash browns",
+      "top_1_score": 0.83,
+      "top_2_item": "breakfast sandwich",
+      "top_2_score": 0.79,
+      "top_3_item": "iced coffee",
+      "top_3_score": 0.69,
+      "reasoning": "Hash Browns is the strongest fit for this morning visit because the customer is a breakfast sandwich loyalist, usually orders sausage biscuit, and has low price sensitivity."
+    },
+    {
+      "customer_id": "C012",
+      "segment": "delivery driver",
+      "visit_time": "afternoon",
+      "top_1_item": "iced coffee",
+      "top_1_score": 0.8,
+      "top_2_item": "cookie",
+      "top_2_score": 0.79,
+      "top_3_item": "protein wrap",
+      "top_3_score": 0.74,
+      "reasoning": "Iced Coffee is the strongest fit for this afternoon visit because the customer is a delivery driver, usually orders black coffee and fries, and has high price sensitivity."
+    },
+    {
+      "customer_id": "C013",
+      "segment": "family dinner buyer",
+      "visit_time": "lunch",
+      "top_1_item": "cookie",
+      "top_1_score": 0.83,
+      "top_2_item": "protein wrap",
+      "top_2_score": 0.67,
+      "top_3_item": "hash browns",
+      "top_3_score": 0.58,
+      "reasoning": "Cookie is the strongest fit for this lunch visit because the customer is a family dinner buyer, usually orders multiple burger meals, and has medium price sensitivity."
+    },
+    {
+      "customer_id": "C014",
+      "segment": "low-carb customer",
+      "visit_time": "lunch",
+      "top_1_item": "protein wrap",
+      "top_1_score": 0.74,
+      "top_2_item": "cookie",
+      "top_2_score": 0.62,
+      "top_3_item": "iced coffee",
+      "top_3_score": 0.56,
+      "reasoning": "Protein Wrap is the strongest fit for this lunch visit because the customer is a low-carb customer, usually orders grilled chicken without bun, and has medium price sensitivity."
+    },
+    {
+      "customer_id": "C015",
+      "segment": "college athlete",
+      "visit_time": "afternoon",
+      "top_1_item": "protein wrap",
+      "top_1_score": 0.79,
+      "top_2_item": "iced coffee",
+      "top_2_score": 0.77,
+      "top_3_item": "cookie",
+      "top_3_score": 0.7,
+      "reasoning": "Protein Wrap is the strongest fit for this afternoon visit because the customer is a college athlete, usually orders chicken sandwich, and has low price sensitivity."
+    },
+    {
+      "customer_id": "C016",
+      "segment": "coffee-only regular",
+      "visit_time": "morning",
+      "top_1_item": "iced coffee",
+      "top_1_score": 0.8,
+      "top_2_item": "hash browns",
+      "top_2_score": 0.75,
+      "top_3_item": "protein wrap",
+      "top_3_score": 0.74,
+      "reasoning": "Iced Coffee is the strongest fit for this morning visit because the customer is a coffee-only regular, usually orders large black coffee, and has high price sensitivity."
+    },
+    {
+      "customer_id": "C017",
+      "segment": "remote worker",
+      "visit_time": "afternoon",
+      "top_1_item": "iced coffee",
+      "top_1_score": 0.8,
+      "top_2_item": "cookie",
+      "top_2_score": 0.73,
+      "top_3_item": "protein wrap",
+      "top_3_score": 0.67,
+      "reasoning": "Iced Coffee is the strongest fit for this afternoon visit because the customer is a remote worker, usually orders cold brew, and has medium price sensitivity."
+    },
+    {
+      "customer_id": "C018",
+      "segment": "road-trip traveler",
+      "visit_time": "morning",
+      "top_1_item": "breakfast sandwich",
+      "top_1_score": 0.83,
+      "top_2_item": "hash browns",
+      "top_2_score": 0.79,
+      "top_3_item": "iced coffee",
+      "top_3_score": 0.69,
+      "reasoning": "Breakfast Sandwich is the strongest fit for this morning visit because the customer is a road-trip traveler, usually orders breakfast combo, and has low price sensitivity."
+    },
+    {
+      "customer_id": "C019",
+      "segment": "teen snack buyer",
+      "visit_time": "late night",
+      "top_1_item": "cookie",
+      "top_1_score": 0.88,
+      "top_2_item": "iced coffee",
+      "top_2_score": 0.62,
+      "top_3_item": "hash browns",
+      "top_3_score": 0.59,
+      "reasoning": "Cookie is the strongest fit for this late night visit because the customer is a teen snack buyer, usually orders milkshake, and has high price sensitivity."
+    },
+    {
+      "customer_id": "C020",
+      "segment": "health-conscious parent",
+      "visit_time": "lunch",
+      "top_1_item": "protein wrap",
+      "top_1_score": 0.84,
+      "top_2_item": "cookie",
+      "top_2_score": 0.67,
+      "top_3_item": "hash browns",
+      "top_3_score": 0.57,
+      "reasoning": "Protein Wrap is the strongest fit for this lunch visit because the customer is a health-conscious parent, usually orders grilled chicken wrap, and has medium price sensitivity."
+    },
+    {
+      "customer_id": "C021",
+      "segment": "early shift worker",
+      "visit_time": "morning",
+      "top_1_item": "breakfast sandwich",
+      "top_1_score": 0.87,
+      "top_2_item": "iced coffee",
+      "top_2_score": 0.83,
+      "top_3_item": "protein wrap",
+      "top_3_score": 0.77,
+      "reasoning": "Breakfast Sandwich is the strongest fit for this morning visit because the customer is a early shift worker, usually orders hot coffee and hash browns, and has low price sensitivity."
+    },
+    {
+      "customer_id": "C022",
+      "segment": "dessert add-on fan",
+      "visit_time": "lunch",
+      "top_1_item": "cookie",
+      "top_1_score": 0.79,
+      "top_2_item": "protein wrap",
+      "top_2_score": 0.63,
+      "top_3_item": "iced coffee",
+      "top_3_score": 0.58,
+      "reasoning": "Cookie is the strongest fit for this lunch visit because the customer is a dessert add-on fan, usually orders cheeseburger combo, and has low price sensitivity."
+    },
+    {
+      "customer_id": "C023",
+      "segment": "price-sensitive senior",
+      "visit_time": "morning",
+      "top_1_item": "hash browns",
+      "top_1_score": 0.78,
+      "top_2_item": "iced coffee",
+      "top_2_score": 0.76,
+      "top_3_item": "protein wrap",
+      "top_3_score": 0.7,
+      "reasoning": "Hash Browns is the strongest fit for this morning visit because the customer is a price-sensitive senior, usually orders senior coffee, and has high price sensitivity."
+    },
+    {
+      "customer_id": "C024",
+      "segment": "plant-forward student",
+      "visit_time": "lunch",
+      "top_1_item": "protein wrap",
+      "top_1_score": 0.8,
+      "top_2_item": "cookie",
+      "top_2_score": 0.76,
+      "top_3_item": "iced coffee",
+      "top_3_score": 0.59,
+      "reasoning": "Protein Wrap is the strongest fit for this lunch visit because the customer is a plant-forward student, usually orders iced tea and small salad, and has high price sensitivity."
+    },
+    {
+      "customer_id": "C025",
+      "segment": "late-night gamer",
+      "visit_time": "late night",
+      "top_1_item": "iced coffee",
+      "top_1_score": 0.84,
+      "top_2_item": "cookie",
+      "top_2_score": 0.72,
+      "top_3_item": "hash browns",
+      "top_3_score": 0.64,
+      "reasoning": "Iced Coffee is the strongest fit for this late night visit because the customer is a late-night gamer, usually orders spicy chicken sandwich, and has medium price sensitivity."
+    }
+  ],
+  "metadata": {
+    "customer_count": 25,
+    "upsell_item_count": 5,
+    "scoring_method": "SSR-inspired scoring with explainable order-context signals"
+  }
+}

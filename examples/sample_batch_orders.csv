@@ -1,0 +1,5 @@
+order_id,store_id,timestamp,visit_time,order_channel,cart_items,available_upsells,customer_segment,party_size,returning_customer
+ORD-20260618-1001,SERV-DEMO-001,2026-06-18T07:15:00Z,morning,drive_thru,hot coffee,"hash browns,breakfast sandwich,iced coffee,protein wrap",early shift worker needing filling breakfast,1,true
+ORD-20260618-1002,SERV-DEMO-002,2026-06-18T12:05:00Z,lunch,drive_thru,cheeseburger combo,"cookie,protein wrap,iced coffee,hash browns",dessert add-on fan with low price sensitivity,1,false
+ORD-20260618-1003,SERV-DEMO-003,2026-06-18T15:30:00Z,afternoon,drive_thru,cold brew,"cookie,iced coffee,protein wrap,hash browns",remote worker looking for small treat,1,true
+ORD-20260618-1004,SERV-DEMO-004,2026-06-18T23:20:00Z,late night,drive_thru,spicy chicken sandwich,"cookie,iced coffee,hash browns,breakfast sandwich",student late-night snack with high price sensitivity,2,false

@@ -1,0 +1,26 @@
+customer_id,segment,visit_time,usual_order,dietary_preference_notes,price_sensitivity,context
+C001,health-conscious regular,morning,black coffee,"low sugar, prefers lighter protein options",medium,commuting before work
+C002,budget-focused student,late night,small fries and soda,no strict dietary notes,high,student late-night snack
+C003,busy parent,morning,large coffee and kids' breakfast items,"family order, mix of sweet and savory",medium,school drop-off with children
+C004,construction worker,lunch,double burger combo,"high-calorie meal, prefers filling food",low,worker lunch break
+C005,office commuter,morning,iced latte,likes caffeine and quick handheld food,medium,commuting to downtown office
+C006,fitness-minded commuter,morning,unsweetened tea,"high protein, avoids fried sides",medium,post-gym commute
+C007,value-menu loyalist,lunch,value burger and water,avoids premium add-ons,high,quick solo lunch on a budget
+C008,sweet-treat impulse buyer,afternoon,vanilla iced coffee,enjoys desserts and snacks,low,afternoon energy dip
+C009,night-shift nurse,late night,hot coffee,"needs caffeine, prefers easy-to-eat items",medium,break during night shift
+C010,vegetarian-leaning regular,lunch,side salad and iced tea,"avoids meat when possible, prefers lighter items",medium,short lunch break
+C011,breakfast sandwich loyalist,morning,sausage biscuit,likes savory breakfast,low,routine drive-thru breakfast
+C012,delivery driver,afternoon,black coffee and fries,needs portable snacks,high,between delivery runs
+C013,family dinner buyer,lunch,multiple burger meals,ordering for adults and kids,medium,family order during errands
+C014,low-carb customer,lunch,grilled chicken without bun,"low carb, avoids cookies and starchy sides",medium,lunch after appointment
+C015,college athlete,afternoon,chicken sandwich,"high protein, large appetite",low,after practice snack
+C016,coffee-only regular,morning,large black coffee,rarely adds food,high,fast commute with exact routine
+C017,remote worker,afternoon,cold brew,likes small treats with coffee,medium,coffee run between meetings
+C018,road-trip traveler,morning,breakfast combo,open to convenient add-ons,low,long drive stop
+C019,teen snack buyer,late night,milkshake,"likes sweet items, limited budget",high,late-night hangout
+C020,health-conscious parent,lunch,grilled chicken wrap,"balanced meal, avoids fried sides",medium,quick parent lunch
+C021,early shift worker,morning,hot coffee and hash browns,needs filling breakfast,low,before early warehouse shift
+C022,dessert add-on fan,lunch,cheeseburger combo,often adds dessert,low,casual lunch treat
+C023,price-sensitive senior,morning,senior coffee,"small portions, predictable order",high,morning routine stop
+C024,plant-forward student,lunch,iced tea and small salad,prefers vegetarian or lighter choices,high,campus lunch break
+C025,late-night gamer,late night,spicy chicken sandwich,likes indulgent snacks and caffeine,medium,late-night snack run
