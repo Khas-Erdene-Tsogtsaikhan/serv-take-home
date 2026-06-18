@@ -5,7 +5,7 @@ The script supports two modes:
 1. Synthetic batch mode for the take-home assignment:
    python serv_ssr_upsell.py --mode synthetic
 
-2. Single live-order scoring mode for integration-style demos:
+2. Single live-order scoring mode for integration-style runs:
    python serv_ssr_upsell.py --mode score --input examples/sample_live_order.json
 
 No external APIs are used. In production, the heuristic scoring layer could be
@@ -38,7 +38,7 @@ matplotlib.set_loglevel("error")
 import matplotlib.pyplot as plt
 
 
-# data shapes used by the batch demo and the live-order scoring path
+# data shapes used by the batch run and the live-order scoring path
 
 @dataclass(frozen=True)
 class CustomerProfile:
@@ -131,7 +131,7 @@ ANCHORS: dict[float, str] = {
 }
 
 
-# synthetic profiles for the cold-start batch demo
+# synthetic profiles for the cold-start batch run
 
 def generate_synthetic_customers() -> list[CustomerProfile]:
     """Create 25 realistic synthetic customer profiles."""
@@ -706,12 +706,12 @@ def top_average_upsell_item(scores: list[ScoreResult]) -> tuple[str, float]:
 def print_demo_examples(
     customers: list[CustomerProfile], recommendations: list[RecommendationResult]
 ) -> None:
-    """Print a few synthetic customers and their top recommendations for demos."""
+    """Print a few synthetic customers and their top recommendations."""
 
     recommendations_by_customer = {
         recommendation.customer_id: recommendation for recommendation in recommendations
     }
-    print("\nDemo examples:")
+    print("\nExample customers:")
     for customer in customers[:3]:
         recommendation = recommendations_by_customer[customer.customer_id]
         print(
